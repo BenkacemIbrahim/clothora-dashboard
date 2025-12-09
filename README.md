@@ -30,6 +30,25 @@ A professional, responsive admin dashboard template built with HTML5, Vanilla Ja
 -   **Phosphor Icons**: For modern, consistent iconography.
 -   **Google Fonts**: Typography using Inter and Dancing Script.
 
+## Screenshots
+
+<div align="center">
+
+<p>
+  <img src="https://github.com/user-attachments/assets/aede3932-0c0a-4578-98f3-fa775f6b60e4" width="800" alt="Screenshot 1" />
+</p>
+
+<p>
+  <img src="https://github.com/user-attachments/assets/21cbda0b-2fe1-40ab-9359-ca4891c6740a" width="800" alt="Screenshot 2" />
+</p>
+
+<p>
+  <img src="https://github.com/user-attachments/assets/09c3727c-41c1-4fea-bce9-fce0e4b9f078" width="800" alt="Screenshot 3" />
+</p>
+
+</div>
+
+
 ## 📂 Project Structure
 
 ```bash
